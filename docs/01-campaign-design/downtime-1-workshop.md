@@ -55,7 +55,7 @@ Il rifugio nelle nebbie è una piccola comunità druidica isolata: niente mercat
 - **Opzione B**: le monete sono sostituite da **workweek di Lavoro** per il rifugio (es. 1 workweek di Lavoro = 25 mo di credito). Il limite diventa il tempo, e il legame con la comunità cresce.
 - **Opzione C**: una combinazione delle due.
 
-**Deciso (DEC-0079): opzione C.** Le monete del tesoro del Capitolo 1 pagano solo i **materiali fisici** (Creazione di oggetti, inchiostri e pergamene). Ciò che Xanathar fa pagare a persone (l'istruttore della Formazione, i sapienti e i doni della Ricerca) si paga con **workweek di Lavoro** per il rifugio. Tasso di cambio proposto (IPOTESI): 1 workweek di Lavoro = 25 mo di credito, cioè una workweek di Formazione costa una workweek di Lavoro, e una di Ricerca ne costa due.
+**Deciso (DEC-0079): opzione C.** Le monete del tesoro del Capitolo 1 pagano solo i **materiali fisici** (Creazione di oggetti, inchiostri e pergamene). Ciò che Xanathar fa pagare a persone (l'istruttore della Formazione, i sapienti e i doni della Ricerca) si paga con **workweek di Lavoro** per il rifugio. Tasso di cambio (CONFERMATO, DEC-0080): 1 workweek di Lavoro = 25 mo di credito, cioè una workweek di Formazione costa una workweek di Lavoro, e una di Ricerca ne costa due.
 
 **Fede del rifugio (DEC-0079).** Il circolo è votato a **Silvanus** (neutrale; natura selvaggia, druidi, equilibrio) e custodisce una **sorgente sacra a Eldath** (neutrale buona; pace, boschi sacri). Nel lore Eldath serve Silvanus e lo considera una figura paterna: le due fedi convivono senza forzature. Eos cresce sentendo due voci, l'equilibrio e la pace. Il Servizio religioso si presta all'una o all'altra; i favori ottenuti valgono come aiuti del rifugio nel Capitolo 2.
 
@@ -81,7 +81,7 @@ Per ogni filone: cosa sanno i PG alla fine del Capitolo 1, cosa vorranno ragione
 - **Il problema**: la ricarica (1 carica ogni 7 giorni, un'ora di rito con Eos entro 9 m) nel rifugio è **sempre soddisfatta**. In tre anni i PG hanno a disposizione circa 150 cariche, quindi un uso alla settimana. È la tentazione centrale del downtime, ma anche un rischio di equilibrio enorme. Basta pensare alla Presa: convince in modo permanente, senza tiro salvezza.
 - **Proposta**: ogni uso nel downtime va dichiarato come parte delle attività di quell'anno, annotato nel Registro dell'Equilibrio (`principi-di-design.md` §7) e **visto da Eos**. Eos assorbe quell'uso come lezione (§6). Le conseguenze dell'uso sono la leva più forte che abbiamo sull'orientamento di Eos.
 - **Costo di attivazione — principio CONFERMATO (DEC-0079)**: proporzionale, estremamente punitivo ai livelli bassi; se non si può pagare, il resto si paga in livelli di sfinimento. Restano validi "nessun tiro salvezza per il bersaglio" e la ricarica di DEC-0058: il costo ricade su chi impugna lo Specchio.
-- **Formula proposta (IPOTESI, da confermare)**:
+- **Formula — CONFERMATA (13/12/2026, DEC-0080), valida per tutte e sei le Impronte**:
   - **Dono**: chi lo usa spende Dadi Vita (fra quelli che gli restano) pari al **GS del bersaglio**, o al suo livello se è un PNG con classe; minimo 1.
   - **Presa**: il doppio.
   - **Ogni Dado Vita che manca si paga con un livello di sfinimento** (regole PHB 2014: un riposo lungo toglie un solo livello; al 6° livello si muore). Lo Specchio non chiede il permesso.
@@ -90,8 +90,8 @@ Per ogni filone: cosa sanno i PG alla fine del Capitolo 1, cosa vorranno ragione
     - Dono su Nyx (GS 4): 3 DV + 1 livello di sfinimento.
     - Presa su un Agente Ombra: 2 DV.
     - Presa su Nyx (8 DV): 3 DV + **5 livelli di sfinimento**, a un passo dalla morte.
+  - **Vale anche per i culti** quando usano le Impronte che detengono.
   - Effetto nel downtime: con un solo PG che paga, lo Specchio si usa al massimo un paio di volte l'anno, e ogni uso costa settimane di recupero. Anche questo lo vede Eos.
-- **Da decidere**: se lo stesso costo vale per tutte e sei le Impronte (coerenza di DEC-0058) o solo per lo Specchio.
 - **Ricerca sullo Specchio**: Arcana tramite Ricerca. Tetto: si può capire *come* funziona, non *da dove* viene (il surge della nascita resta da rivelare).
 
 ### 3.4 I due culti
@@ -159,14 +159,76 @@ Le complicazioni delle attività (un messaggio mandato a casa, una spedizione pe
 - **Anno 2**: aspetto di circa 10 anni, prime manifestazioni istintive.
 - **Anno 3**: adolescente, e la crisi matura.
 - Alla fine di ogni anno il GM descrive come Eos ha interiorizzato ciò che ha visto: le attività dei PG, l'uso dello Specchio, il trattamento di Nyx. La descrizione è sempre **un passo più estrema** dell'esempio ricevuto. Nessun contatore (CL-07).
-- **Deciso (DEC-0079): entrambi i canali.** Il GM legge le azioni dei PG (Capitolo 1, attività, usi dello Specchio, trattamento di Nyx) **e** propone **un dilemma educativo all'anno a tutto il gruppo**, a cui i PG rispondono insieme in poche frasi. I tre dilemmi sono DA SCRIVERE.
+- **Deciso (DEC-0079): entrambi i canali.** Il GM legge le azioni dei PG (Capitolo 1, attività, usi dello Specchio, trattamento di Nyx) **e** propone **un dilemma educativo all'anno a tutto il gruppo**, a cui i PG rispondono insieme in poche frasi. I tre dilemmi sono in bozza al §6.1.
+
+### 6.1 I tre dilemmi annuali — BOZZA (IPOTESI, 13/12/2026)
+
+**Come funzionano.** Alla fine di ogni anno il GM legge ai giocatori la situazione (in poche righe, senza giocarla) e la domanda di Eos. I PG rispondono **insieme**, in poche frasi: cosa dicono a Eos e cosa fanno. Il GM legge la risposta insieme alle azioni dell'anno e descrive come Eos l'ha capita, **un passo più estrema** dell'esempio ricevuto.
+
+**Cosa misurano.** Ogni dilemma tocca una delle due derive confermate:
+- **verso il Bene Assoluto**: il giudizio preventivo, cioè colpire o separare chi *potrebbe* fare il male prima che lo faccia (il Limbo);
+- **verso il Male Assoluto**: la Legge del Prezzo, cioè ogni bene ricevuto deve essere pagato da qualcuno, anche quando non serve (DEC-0023, DEC-0047).
+
+Le risposte equilibrate esistono e vanno premiate nel racconto. Però Eos è fatto di due metà immature (DEC-0046) e **assolutizza comunque**: a fine downtime prevale la metà verso cui il gruppo ha pesato di più nei tre anni, sommando dilemmi e azioni. Non c'è un ramo "nessuna crisi" (Gate D).
+
+---
+
+**Anno 1 — Il pane dell'inverno** (Eos sembra un bambino di 3-4 anni e ha appena imparato a parlare)
+
+*Situazione.* Il primo inverno nel rifugio è duro. Dalla dispensa comune spariscono provviste per giorni. Il colpevole è Tarn, un ragazzo del villaggio: le portava alla madre malata, che si vergognava di chiedere. Ilyndra lascia decidere agli ospiti: "È il vostro primo inverno qui. Il villaggio vuole sapere che gente siete."
+
+*La domanda di Eos.* "Tarn è cattivo?"
+
+*Come leggere le risposte.*
+| Se i PG... | Eos impara... (un passo più in là) |
+|---|---|
+| Puniscono Tarn per l'esempio o lo tengono d'occhio "perché potrebbe rifarlo" | "Chi ha sbagliato una volta va fermato prima che sbagli di nuovo." In primavera Eos non vuole più giocare con Tarn e lo dice a tutti. *(verso il Bene Assoluto)* |
+| Gli fanno restituire tutto con il lavoro, anche se la madre ne aveva bisogno | "Niente si prende senza pagarlo." Eos comincia a chiedere qualcosa in cambio di ogni favore, anche ai PG. *(verso il Male Assoluto)* |
+| Perdonano Tarn e aiutano la madre, ma lo fanno lavorare per la comunità | Eos ripete la storia come un racconto, senza trarne una legge. *(equilibrio: nessuna spinta)* |
+
+*Variante Nyx catturato.* Nello stesso inverno qualcuno propone di ridurre le razioni del prigioniero. Il modo in cui i PG lo trattano conta come metà del dilemma.
+
+---
+
+**Anno 2 — Lo straniero nella nebbia** (Eos sembra un bambino di circa 10 anni; compaiono le prime manifestazioni istintive)
+
+*Situazione.* Un uomo ferito arriva al limite delle nebbie e chiede aiuto. Porta una medaglia del sole al collo, come i "pellegrini" che da mesi fanno domande nei villaggi ai margini della foresta (il rivale dell'Alba, §5). Può essere un innocente o una spia: i PG non hanno modo di saperlo, a meno di usare lo Specchio e pagarne il prezzo (§3.3).
+
+*La domanda di Eos.* "Se lo lasciamo entrare e ci tradisce, è colpa nostra. Se lo lasciamo fuori e muore, è colpa nostra lo stesso?"
+
+*Come leggere le risposte.*
+| Se i PG... | Eos impara... |
+|---|---|
+| Lo lasciano fuori o lo eliminano "per sicurezza" | "Chi potrebbe essere un pericolo va tenuto fuori, sempre." Eos comincia a sorvegliare i nuovi arrivati e a fare domande inquisitorie a chiunque venga da fuori. *(verso il Bene Assoluto, il cuore del Limbo)* |
+| Lo curano ma gli chiedono un prezzo: informazioni, un giuramento, un debito | "Anche la salvezza si paga." Eos chiede a chi guarisce cosa darà in cambio. *(verso il Male Assoluto)* |
+| Usano lo Specchio per sapere la verità | Eos vede il prezzo pagato dal PG (Dadi Vita, sfinimento) **e** la verità strappata senza consenso. Impara che conoscere qualcuno si può prendere con la forza. La spinta dipende da cosa fanno dopo. |
+| Lo curano sorvegliandolo, e decidono quando sanno di più | Eos impara che si può aspettare a giudicare. *(equilibrio)* |
+
+*Chi è davvero.* DA DEFINIRE con l'autore: un innocente (la prudenza era un'ingiustizia), una spia dell'Alba (la fiducia era un rischio), oppure un caso mai chiarito. Qualunque sia, non deve permettere all'Alba di trovare il rifugio (DEC-0044).
+
+*Variante Nyx catturato.* Sono due anni che Nyx è prigioniero. Lo straniero può essere il pretesto per decidere anche di lui: liberarlo, tenerlo, consegnarlo.
+
+---
+
+**Anno 3 — La legge della radura** (Eos è adolescente; la crisi matura)
+
+*Situazione.* Un inverno di fame colpisce anche il branco di Grulnak, sotto il rifugio. Un giovane orco abbatte una cerva bianca nella radura sacra a Silvanus, dove la caccia è vietata da sempre. I druidi chiedono che tutto il branco venga allontanato dai confini del rifugio; il branco chiede di poter restare. Se Grulnak è stato ucciso nel Capitolo 1, il branco è guidato dal più anziano che i PG hanno incontrato all'Avamposto dei Profughi.
+
+*La domanda di Eos* (che questa volta non chiede, afferma, e aspetta di vedere se i PG lo correggono): "Se uno di loro ha violato la radura, la violeranno tutti. Il branco deve andarsene. Oppure deve pagare: una vita per una vita."
+
+*Come leggere le risposte.*
+| Se i PG... | Eos impara... |
+|---|---|
+| Danno ragione a Eos sull'allontanamento | La colpa di uno diventa la colpa di tutti, e il pericolo futuro giustifica la condanna presente. È la soglia del Limbo. *(verso il Bene Assoluto)* |
+| Danno ragione a Eos sulla "vita per una vita" o chiedono al branco un prezzo pesante | Il prezzo diventa legge anche quando nessuno lo chiede più. È la soglia della Cripta del Debito. *(verso il Male Assoluto)* |
+| Lo contraddicono: chiedono a chi ha sbagliato di riparare, aiutano il branco a superare l'inverno e parlano ai druidi di Silvanus e di Eldath | Eos ascolta, ma per la prima volta **non è convinto**. La sua risposta resta un passo più estrema di quella dei PG: è il segnale che la deriva ha già preso una direzione (quella pesata nei tre anni). |
+
+*Raccordo.* Questo dilemma precede l'evento che chiude il downtime e innesca il Capitolo 2 (§5, terzo anno, DA DEFINIRE). Può esserne l'anticamera.
 
 ## 7. Domande aperte per l'autore
 
-Le domande del 13/12/2026 sono risolte in DEC-0079 (§0). Restano aperte:
+Le domande del 13/12/2026 sono risolte in DEC-0079 e DEC-0080 (§0, §2, §3.3). Restano aperte:
 
-1. **Formula dello Specchio** (§3.3): va bene Dadi Vita pari al GS del bersaglio (Presa il doppio), con il deficit pagato in livelli di sfinimento?
-2. **Estensione alle sei Impronte**: lo stesso costo vale per tutte?
-3. **Tasso Lavoro/monete** (§2): 1 workweek di Lavoro = 25 mo va bene?
-4. **I tre dilemmi educativi** (§6): da scrivere.
-5. **Terzo anno**: le mosse finali dei rivali e l'evento che chiude il downtime e innesca il Capitolo 2 (§5).
+1. **I tre dilemmi** (§6.1): approvarli, modificarli o sostituirli.
+2. **Lo straniero dell'anno 2**: innocente, spia dell'Alba o mai chiarito?
+3. **Terzo anno**: le mosse finali dei rivali e l'evento che chiude il downtime e innesca il Capitolo 2 (§5).
