@@ -149,9 +149,27 @@ Xanathar prevede **rivali**: PNG o organizzazioni che lavorano contro i PG duran
 |---|---|---|
 | 1 | "Pellegrini" chiedono notizie di un neonato nei villaggi ai margini della foresta | Spie da Shadowfell cercano tracce; se Nyx è fuggito, il Velo restringe la zona |
 | 2 | Le domande si avvicinano; qualcuno del rifugio, fuori per commercio, viene avvicinato. **Lo straniero nella nebbia** (DEC-0081): un uomo ferito con una medaglia del sole arriva al limite delle nebbie e chiede aiuto. Chi sia **non viene mai chiarito**: i PG decidono senza saperlo, a meno di usare lo Specchio e pagarne il costo (§3.3). Comunque vada, l'Alba non trova il rifugio (DEC-0044). | Sparizioni di testimoni lungo le rotte possibili dei PG |
-| 3 | DA DEFINIRE insieme all'innesco del Capitolo 2 | DA DEFINIRE insieme all'innesco del Capitolo 2 |
+| 3 | **Notizie lontane (DEC-0082)**: arrivano voci di un "miracolo del sole" in una città lontana, una resurrezione pubblica che l'Alba presenta come segno di Amaunator (obiettivo 2 del Gate C, DEC-0045). Sono solo voci: le notizie piene arrivano nel Downtime II. | **Notizie lontane (DEC-0082)**: sparizioni inspiegabili nei villaggi della valle del Delimbiyr, portate al rifugio dalla rete di Ilyndra o dal branco di Grulnak. |
 
 Le complicazioni delle attività (un messaggio mandato a casa, una spedizione per i materiali, un contatto con il branco di Grulnak) sono **il canale** attraverso cui i rivali avanzano. La regola resta quella di DEC-0044: i culti non trovano il rifugio e non entrano in contatto con Eos.
+
+### 5.1 L'evento che chiude il downtime: il primo atto assoluto — CONFERMATO nel principio (DEC-0082), dettagli IPOTESI
+
+Alla fine del terzo anno, dopo "La porta chiusa" (§6.1), Eos compie nel rifugio il suo **primo gesto da Assoluto su una persona**. I PG lo scoprono. È il checkpoint del **livello 4** (DEC-0079) e l'apertura del Capitolo 2, dove la crisi si gioca per intero.
+
+**Ramo Bene Assoluto — Il primo prigioniero.** Una mattina qualcuno nel rifugio non c'è più: il letto ancora caldo, nessuna traccia. Eos è sereno. *"Non farà più male a nessuno. Non gli ho fatto del male: l'ho solo messo dove non può farne."* È la prima anima del Limbo, rinchiusa per un male che non ha ancora commesso.
+- Chi sparisce (IPOTESI, in ordine di forza):
+  - **Nyx**, se catturato: il "colpevole futuro" più ovvio, e i PG dovranno decidere se andarlo a riprendere;
+  - **lo straniero**, se è stato accolto: il dubbio sulla sua identità (DEC-0081) diventa insopportabile;
+  - **Tarn**, il ragazzo dell'anno 1: un innocente, che rende la scena più dura.
+
+**Ramo Male Assoluto — Il primo debito.** Eos guarisce qualcuno, di sua iniziativa e senza che glielo abbia chiesto. Il giorno dopo il guarito ha perso qualcosa per sempre: la voce, un ricordo, la vista da un occhio. *"Ha ricevuto. Ha pagato. È giusto così."* È la Legge del Prezzo come confermata: paga chi riceve il beneficio, anche se non l'ha chiesto, e il debito è irrevocabile (`gli-assoluti-e-il-male-necessario.md` §17-19).
+- Chi viene "guarito" (IPOTESI):
+  - **un PG** stremato dallo sfinimento dello Specchio (DEC-0080): il costo pagato per proteggere Eos diventa un debito verso Eos;
+  - **Ilyndra**, anziana e malata;
+  - **un bambino del rifugio**.
+
+**Cosa arriva ai PG insieme all'evento** (rivelazioni di fine downtime, §1): le notizie lontane dei culti (§5, anno 3), e la constatazione che Eos non ha nascosto niente, perché è convinto di aver fatto la cosa giusta.
 
 ## 6. Crescita ed educazione di Eos — IPOTESI (dalla proposta del 05/11/2026, ancora da decidere)
 
@@ -161,7 +179,7 @@ Le complicazioni delle attività (un messaggio mandato a casa, una spedizione pe
 - Alla fine di ogni anno il GM descrive come Eos ha interiorizzato ciò che ha visto: le attività dei PG, l'uso dello Specchio, il trattamento di Nyx. La descrizione è sempre **un passo più estrema** dell'esempio ricevuto. Nessun contatore (CL-07).
 - **Deciso (DEC-0079): entrambi i canali.** Il GM legge le azioni dei PG (Capitolo 1, attività, usi dello Specchio, trattamento di Nyx) **e** propone **un dilemma educativo all'anno a tutto il gruppo**, a cui i PG rispondono insieme in poche frasi. I tre dilemmi sono in bozza al §6.1.
 
-### 6.1 I tre dilemmi annuali — BOZZA 2 (IPOTESI, 13/12/2026)
+### 6.1 I tre dilemmi annuali — CONFERMATI (13/12/2026, DEC-0082)
 
 > **Aggiornamento 13/12/2026.** La prima bozza (il pane dell'inverno, lo straniero nella nebbia, la legge della radura) è **SCARTATA come dilemmi** su richiesta dell'autore: servono dilemmi più introspettivi e con esiti espliciti. Lo straniero passa fra le mosse dei rivali dell'anno 2 (§5), con identità mai chiarita (DEC-0081). Il pane dell'inverno e la radura restano utilizzabili come complicazioni o scene di vita del rifugio.
 
@@ -221,11 +239,11 @@ Nessun dilemma fa manifestare la parte oscura o la parte buona di Eos: nel canon
 | Gli dicono di aprirla solo se chi c'è dietro "si guadagna" il posto, o se ne paga il prezzo | Applica la Legge del Prezzo a sé stesso: anche una parte di lui deve pagare per esistere. | Nel sogno chiude la porta con un registro appeso: chi è dietro uscirà quando avrà saldato il conto. | È la nascita della Cripta del Debito: la sua parte buona è la prima debitrice. *(verso il Male)* |
 | Gli dicono di non murarla e di non aprirla ora: chi c'è dietro è parte di lui, e verrà il tempo di conoscerlo | Ascolta, ma **non è convinto**: ha già paura. | Fa comunque la scelta della metà che ha pesato di più nei tre anni, ma ricorda le parole dei PG. | Nel Capitolo 2 Eos sa già, da qualche parte, che i PG gli avevano detto di non farlo: il dubbio ha un appiglio. *(equilibrio)* |
 
-*Raccordo.* Questo dilemma è l'anticamera dell'evento che chiude il downtime e innesca il Capitolo 2 (§5, terzo anno, DA DEFINIRE): la porta murata nel sogno diventa qualcosa di reale.
+*Raccordo.* Questo dilemma è l'anticamera dell'evento che chiude il downtime e innesca il Capitolo 2 (§5.1): la porta murata nel sogno diventa qualcosa di reale.
 
 ---
 
-**Esito complessivo (IPOTESI)**
+**Esito complessivo — CONFERMATO (DEC-0082)**
 
 | Bilancio dei tre anni (dilemmi + azioni) | Ramo del Capitolo 2 |
 |---|---|
@@ -233,12 +251,11 @@ Nessun dilemma fa manifestare la parte oscura o la parte buona di Eos: nel canon
 | Prevale la Legge del Prezzo | Crisi della Cripta del Debito (Male Assoluto) |
 | Parità | Decidono le azioni dei PG (Specchio, Nyx, trattamento del rifugio); se c'è ancora parità, decide l'anno 3 |
 
-Ogni risposta "di equilibrio" data nei tre anni diventa un **ricordo** che i PG possono richiamare nel Capitolo 2 per confutare l'Assoluto. Proposta meccanica: ogni ricordo dà **vantaggio a una prova** di confutazione (Persuasione o Intuizione) nel Capitolo 2, oppure permette di ripetere una prova fallita. Se i PG hanno solo risposte di equilibrio, Eos assolutizza comunque (DEC-0046), ma il Capitolo 2 parte con tre ricordi in mano.
+Ogni risposta "di equilibrio" data nei tre anni diventa un **ricordo** che i PG possono richiamare nel Capitolo 2 per confutare l'Assoluto. Meccanica (CONFERMATA): ogni ricordo dà **vantaggio a una prova** di confutazione (Persuasione o Intuizione) nel Capitolo 2; si spende una volta. Se i PG hanno solo risposte di equilibrio, Eos assolutizza comunque (DEC-0046), ma il Capitolo 2 parte con tre ricordi in mano.
 
 ## 7. Domande aperte per l'autore
 
-Risolte: DEC-0079, DEC-0080, DEC-0081 (identità dello straniero mai chiarita). Restano aperte:
+Risolte: DEC-0079, DEC-0080, DEC-0081, DEC-0082. Restano aperte:
 
-1. **I tre dilemmi, bozza 2** (§6.1): approvarli, modificarli o sostituirli.
-2. **Esito complessivo** (§6.1): bilancio e "ricordi" come vantaggio nel Capitolo 2.
-3. **Terzo anno**: le mosse finali dei rivali e l'evento che chiude il downtime e innesca il Capitolo 2 (§5).
+1. **Chi è colpito dal primo atto assoluto** (§5.1), in ciascun ramo.
+2. **Promozione nel manuale**: scrivere `Interludio1.tex` dal materiale CONFERMATO.
