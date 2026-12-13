@@ -153,18 +153,18 @@ Xanathar prevede **rivali**: PNG o organizzazioni che lavorano contro i PG duran
 
 Le complicazioni delle attività (un messaggio mandato a casa, una spedizione per i materiali, un contatto con il branco di Grulnak) sono **il canale** attraverso cui i rivali avanzano. La regola resta quella di DEC-0044: i culti non trovano il rifugio e non entrano in contatto con Eos.
 
-### 5.1 L'evento che chiude il downtime: il primo atto assoluto — CONFERMATO nel principio (DEC-0082), dettagli IPOTESI
+### 5.1 L'evento che chiude il downtime: il primo atto assoluto — CONFERMATO (DEC-0082, DEC-0083)
 
 Alla fine del terzo anno, dopo "La porta chiusa" (§6.1), Eos compie nel rifugio il suo **primo gesto da Assoluto su una persona**. I PG lo scoprono. È il checkpoint del **livello 4** (DEC-0079) e l'apertura del Capitolo 2, dove la crisi si gioca per intero.
 
 **Ramo Bene Assoluto — Il primo prigioniero.** Una mattina qualcuno nel rifugio non c'è più: il letto ancora caldo, nessuna traccia. Eos è sereno. *"Non farà più male a nessuno. Non gli ho fatto del male: l'ho solo messo dove non può farne."* È la prima anima del Limbo, rinchiusa per un male che non ha ancora commesso.
-- Chi sparisce (IPOTESI, in ordine di forza):
+- Chi sparisce (**CONFERMATO, DEC-0083: a cascata**, nell'ordine):
   - **Nyx**, se catturato: il "colpevole futuro" più ovvio, e i PG dovranno decidere se andarlo a riprendere;
   - **lo straniero**, se è stato accolto: il dubbio sulla sua identità (DEC-0081) diventa insopportabile;
   - **Tarn**, il ragazzo dell'anno 1: un innocente, che rende la scena più dura.
 
 **Ramo Male Assoluto — Il primo debito.** Eos guarisce qualcuno, di sua iniziativa e senza che glielo abbia chiesto. Il giorno dopo il guarito ha perso qualcosa per sempre: la voce, un ricordo, la vista da un occhio. *"Ha ricevuto. Ha pagato. È giusto così."* È la Legge del Prezzo come confermata: paga chi riceve il beneficio, anche se non l'ha chiesto, e il debito è irrevocabile (`gli-assoluti-e-il-male-necessario.md` §17-19).
-- Chi viene "guarito" (IPOTESI):
+- Chi viene "guarito" (**CONFERMATO, DEC-0083: un PG**, quello che ha pagato di più per Eos, di norma il più stremato dallo sfinimento delle Impronte; se nessuno le ha usate, il PG che più si è sacrificato per proteggerlo). Opzioni scartate:
   - **un PG** stremato dallo sfinimento dello Specchio (DEC-0080): il costo pagato per proteggere Eos diventa un debito verso Eos;
   - **Ilyndra**, anziana e malata;
   - **un bambino del rifugio**.
@@ -255,7 +255,4 @@ Ogni risposta "di equilibrio" data nei tre anni diventa un **ricordo** che i PG 
 
 ## 7. Domande aperte per l'autore
 
-Risolte: DEC-0079, DEC-0080, DEC-0081, DEC-0082. Restano aperte:
-
-1. **Chi è colpito dal primo atto assoluto** (§5.1), in ciascun ramo.
-2. **Promozione nel manuale**: scrivere `Interludio1.tex` dal materiale CONFERMATO.
+Risolte: DEC-0078--0083. Il materiale CONFERMATO è stato promosso nel manuale in `latex/manual/Interludio1.tex` (13/12/2026). Nessuna domanda aperta sul Downtime I.
