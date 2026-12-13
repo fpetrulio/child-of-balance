@@ -148,7 +148,7 @@ Xanathar prevede **rivali**: PNG o organizzazioni che lavorano contro i PG duran
 | Anno | Alba Incorrotta (rivale) | Velo dell'Ultima Quiete (rivale) |
 |---|---|---|
 | 1 | "Pellegrini" chiedono notizie di un neonato nei villaggi ai margini della foresta | Spie da Shadowfell cercano tracce; se Nyx è fuggito, il Velo restringe la zona |
-| 2 | Le domande si avvicinano; qualcuno del rifugio, fuori per commercio, viene avvicinato | Sparizioni di testimoni lungo le rotte possibili dei PG |
+| 2 | Le domande si avvicinano; qualcuno del rifugio, fuori per commercio, viene avvicinato. **Lo straniero nella nebbia** (DEC-0081): un uomo ferito con una medaglia del sole arriva al limite delle nebbie e chiede aiuto. Chi sia **non viene mai chiarito**: i PG decidono senza saperlo, a meno di usare lo Specchio e pagarne il costo (§3.3). Comunque vada, l'Alba non trova il rifugio (DEC-0044). | Sparizioni di testimoni lungo le rotte possibili dei PG |
 | 3 | DA DEFINIRE insieme all'innesco del Capitolo 2 | DA DEFINIRE insieme all'innesco del Capitolo 2 |
 
 Le complicazioni delle attività (un messaggio mandato a casa, una spedizione per i materiali, un contatto con il branco di Grulnak) sono **il canale** attraverso cui i rivali avanzano. La regola resta quella di DEC-0044: i culti non trovano il rifugio e non entrano in contatto con Eos.
@@ -161,74 +161,84 @@ Le complicazioni delle attività (un messaggio mandato a casa, una spedizione pe
 - Alla fine di ogni anno il GM descrive come Eos ha interiorizzato ciò che ha visto: le attività dei PG, l'uso dello Specchio, il trattamento di Nyx. La descrizione è sempre **un passo più estrema** dell'esempio ricevuto. Nessun contatore (CL-07).
 - **Deciso (DEC-0079): entrambi i canali.** Il GM legge le azioni dei PG (Capitolo 1, attività, usi dello Specchio, trattamento di Nyx) **e** propone **un dilemma educativo all'anno a tutto il gruppo**, a cui i PG rispondono insieme in poche frasi. I tre dilemmi sono in bozza al §6.1.
 
-### 6.1 I tre dilemmi annuali — BOZZA (IPOTESI, 13/12/2026)
+### 6.1 I tre dilemmi annuali — BOZZA 2 (IPOTESI, 13/12/2026)
 
-**Come funzionano.** Alla fine di ogni anno il GM legge ai giocatori la situazione (in poche righe, senza giocarla) e la domanda di Eos. I PG rispondono **insieme**, in poche frasi: cosa dicono a Eos e cosa fanno. Il GM legge la risposta insieme alle azioni dell'anno e descrive come Eos l'ha capita, **un passo più estrema** dell'esempio ricevuto.
+> **Aggiornamento 13/12/2026.** La prima bozza (il pane dell'inverno, lo straniero nella nebbia, la legge della radura) è **SCARTATA come dilemmi** su richiesta dell'autore: servono dilemmi più introspettivi e con esiti espliciti. Lo straniero passa fra le mosse dei rivali dell'anno 2 (§5), con identità mai chiarita (DEC-0081). Il pane dell'inverno e la radura restano utilizzabili come complicazioni o scene di vita del rifugio.
 
-**Cosa misurano.** Ogni dilemma tocca una delle due derive confermate:
-- **verso il Bene Assoluto**: il giudizio preventivo, cioè colpire o separare chi *potrebbe* fare il male prima che lo faccia (il Limbo);
-- **verso il Male Assoluto**: la Legge del Prezzo, cioè ogni bene ricevuto deve essere pagato da qualcuno, anche quando non serve (DEC-0023, DEC-0047).
+**Come funzionano.** Alla fine di ogni anno il GM legge la situazione in poche righe, senza giocarla. Eos rivolge ai PG una domanda **su sé stesso**. I PG rispondono **insieme**, in poche frasi: cosa gli dicono e cosa fanno. Il GM legge la risposta insieme alle azioni dell'anno e applica l'esito.
 
-Le risposte equilibrate esistono e vanno premiate nel racconto. Però Eos è fatto di due metà immature (DEC-0046) e **assolutizza comunque**: a fine downtime prevale la metà verso cui il gruppo ha pesato di più nei tre anni, sommando dilemmi e azioni. Non c'è un ramo "nessuna crisi" (Gate D).
+**Cosa misurano.** Ogni dilemma tocca le due derive confermate, applicate da Eos **a sé stesso** prima che al mondo:
+- **verso il Bene Assoluto**: il giudizio preventivo, cioè rinchiudere ciò che *potrebbe* fare il male prima che lo faccia (il Limbo, dove finisce la sua parte oscura);
+- **verso il Male Assoluto**: la Legge del Prezzo, cioè ogni bene ricevuto è un debito di chi lo riceve (la Cripta del Debito, dove finisce la sua parte buona, DEC-0047).
 
----
-
-**Anno 1 — Il pane dell'inverno** (Eos sembra un bambino di 3-4 anni e ha appena imparato a parlare)
-
-*Situazione.* Il primo inverno nel rifugio è duro. Dalla dispensa comune spariscono provviste per giorni. Il colpevole è Tarn, un ragazzo del villaggio: le portava alla madre malata, che si vergognava di chiedere. Ilyndra lascia decidere agli ospiti: "È il vostro primo inverno qui. Il villaggio vuole sapere che gente siete."
-
-*La domanda di Eos.* "Tarn è cattivo?"
-
-*Come leggere le risposte.*
-| Se i PG... | Eos impara... (un passo più in là) |
-|---|---|
-| Puniscono Tarn per l'esempio o lo tengono d'occhio "perché potrebbe rifarlo" | "Chi ha sbagliato una volta va fermato prima che sbagli di nuovo." In primavera Eos non vuole più giocare con Tarn e lo dice a tutti. *(verso il Bene Assoluto)* |
-| Gli fanno restituire tutto con il lavoro, anche se la madre ne aveva bisogno | "Niente si prende senza pagarlo." Eos comincia a chiedere qualcosa in cambio di ogni favore, anche ai PG. *(verso il Male Assoluto)* |
-| Perdonano Tarn e aiutano la madre, ma lo fanno lavorare per la comunità | Eos ripete la storia come un racconto, senza trarne una legge. *(equilibrio: nessuna spinta)* |
-
-*Variante Nyx catturato.* Nello stesso inverno qualcuno propone di ridurre le razioni del prigioniero. Il modo in cui i PG lo trattano conta come metà del dilemma.
+Nessun dilemma fa manifestare la parte oscura o la parte buona di Eos: nel canone la metà imprigionata non è mai apparsa (`il-limbo-di-eos.md` §6). I dilemmi mostrano solo come Eos impara a trattare ciò che di sé gli fa paura.
 
 ---
 
-**Anno 2 — Lo straniero nella nebbia** (Eos sembra un bambino di circa 10 anni; compaiono le prime manifestazioni istintive)
+**Anno 1 — Il primo errore** (Eos sembra un bambino di 3-4 anni)
 
-*Situazione.* Un uomo ferito arriva al limite delle nebbie e chiede aiuto. Porta una medaglia del sole al collo, come i "pellegrini" che da mesi fanno domande nei villaggi ai margini della foresta (il rivale dell'Alba, §5). Può essere un innocente o una spia: i PG non hanno modo di saperlo, a meno di usare lo Specchio e pagarne il prezzo (§3.3).
+*Situazione.* Giocando vicino alla sorgente di Eldath, Eos rompe la ciotola di pietra con cui Ilyndra versa l'acqua del rito della veglia: un oggetto più vecchio del villaggio. Nasconde i cocci. Il giorno dopo la colpa ricade su Tarn, un ragazzo del rifugio, che viene rimproverato davanti a tutti. La sera Eos va dai PG, da solo.
 
-*La domanda di Eos.* "Se lo lasciamo entrare e ci tradisce, è colpa nostra. Se lo lasciamo fuori e muore, è colpa nostra lo stesso?"
+*La domanda di Eos.* "Se nessuno sa che sono stato io, ho sbagliato lo stesso?"
 
-*Come leggere le risposte.*
-| Se i PG... | Eos impara... |
-|---|---|
-| Lo lasciano fuori o lo eliminano "per sicurezza" | "Chi potrebbe essere un pericolo va tenuto fuori, sempre." Eos comincia a sorvegliare i nuovi arrivati e a fare domande inquisitorie a chiunque venga da fuori. *(verso il Bene Assoluto, il cuore del Limbo)* |
-| Lo curano ma gli chiedono un prezzo: informazioni, un giuramento, un debito | "Anche la salvezza si paga." Eos chiede a chi guarisce cosa darà in cambio. *(verso il Male Assoluto)* |
-| Usano lo Specchio per sapere la verità | Eos vede il prezzo pagato dal PG (Dadi Vita, sfinimento) **e** la verità strappata senza consenso. Impara che conoscere qualcuno si può prendere con la forza. La spinta dipende da cosa fanno dopo. |
-| Lo curano sorvegliandolo, e decidono quando sanno di più | Eos impara che si può aspettare a giudicare. *(equilibrio)* |
-
-*Chi è davvero.* DA DEFINIRE con l'autore: un innocente (la prudenza era un'ingiustizia), una spia dell'Alba (la fiducia era un rischio), oppure un caso mai chiarito. Qualunque sia, non deve permettere all'Alba di trovare il rifugio (DEC-0044).
-
-*Variante Nyx catturato.* Sono due anni che Nyx è prigioniero. Lo straniero può essere il pretesto per decidere anche di lui: liberarlo, tenerlo, consegnarlo.
+| Se i PG... | Cosa impara Eos | Cosa fa l'anno dopo | Eredità per il Capitolo 2 |
+|---|---|---|---|
+| Gli dicono che chi sbaglia deve essere punito, e lo puniscono duramente o lo fanno punire | "Chi sbaglia una volta è uno che sbaglia. Va fermato." | Si autopunisce per ogni piccolo errore; poi comincia a sorvegliare gli altri bambini e a riferire ogni mancanza, anche quelle che non sono ancora successe ("Tarn stava per..."). | Prima traccia del giudizio preventivo: nel Limbo, alcune anime sono finite lì per colpe "che stavano per commettere". *(verso il Bene)* |
+| Gli dicono che deve ripagare: lavorare finché la ciotola non è "restituita", e chiedere a Tarn cosa vuole in cambio del torto | "Ogni cosa rotta è un debito. E anche ogni perdono." | Tiene un conto: dei favori che riceve, di quelli che fa, dei torti. Rifiuta i doni, se non sa come ripagarli. | Prima traccia della Legge del Prezzo: nella Cripta i debiti sono registrati come lui li registra adesso. *(verso il Male)* |
+| Lo accompagnano a confessare, gli fanno riparare a Tarn, e gli dicono che gli vogliono bene lo stesso | "Si può sbagliare, dirlo, rimediare, ed essere ancora amati." | Confessa i propri errori senza paura. | Nel Capitolo 2, quando i PG ricordano a Eos questo momento, l'argomento ha un peso reale (vedi "Esito complessivo"). *(equilibrio)* |
+| Gli dicono di tacere: "nessuno lo saprà" | "La verità è una cosa che si sceglie se dire." | Comincia a mentire, anche ai PG, quando gli conviene. Non è una spinta verso un Assoluto. | Nel Capitolo 2 i PG non possono fidarsi di ciò che Eos racconta di sé: le sue parole sulla propria crisi vanno verificate. *(nessuna spinta, ma un costo)* |
 
 ---
 
-**Anno 3 — La legge della radura** (Eos è adolescente; la crisi matura)
+**Anno 2 — Perché mi tenete?** (Eos sembra un bambino di circa 10 anni; compaiono le prime manifestazioni istintive)
 
-*Situazione.* Un inverno di fame colpisce anche il branco di Grulnak, sotto il rifugio. Un giovane orco abbatte una cerva bianca nella radura sacra a Silvanus, dove la caccia è vietata da sempre. I druidi chiedono che tutto il branco venga allontanato dai confini del rifugio; il branco chiede di poter restare. Se Grulnak è stato ucciso nel Capitolo 1, il branco è guidato dal più anziano che i PG hanno incontrato all'Avamposto dei Profughi.
+*Situazione.* Eos è cresciuto in due anni quanto un altro bambino in dieci. I bambini del rifugio hanno smesso di giocare con lui: uno lo ha chiamato "mostro". Quando si arrabbia, le piante intorno a lui fioriscono o seccano, e lui non sa perché. Ha sentito un adulto dire che i PG sono lì "per la profezia".
 
-*La domanda di Eos* (che questa volta non chiede, afferma, e aspetta di vedere se i PG lo correggono): "Se uno di loro ha violato la radura, la violeranno tutti. Il branco deve andarsene. Oppure deve pagare: una vita per una vita."
+*La domanda di Eos.* "Mi volete bene, o dovete?"
 
-*Come leggere le risposte.*
-| Se i PG... | Eos impara... |
+È una domanda anche per i PG: devono dire, a lui e a sé stessi, perché sono rimasti.
+
+| Se i PG... | Cosa impara Eos | Cosa fa l'anno dopo | Eredità per il Capitolo 2 |
+|---|---|---|---|
+| Gli dicono che è destinato a grandi cose e che deve essere migliore di tutti | "Io non posso sbagliare. Gli altri sì, e io devo impedirlo." | Diventa perfezionista e severo; corregge gli adulti; si offende se qualcuno dubita di lui. | Eos Bene Assoluto si sente investito del compito di impedire il male altrui, e non tollera di essere messo in dubbio. *(verso il Bene)* |
+| Gli dicono che la profezia li ha vincolati, o che hanno un debito con il rifugio | "L'affetto è un contratto. Mi tengono perché devono pagare qualcosa." | Comincia a "ricambiare" l'affetto in modo contabile: piccoli servizi in cambio di attenzioni. Si sente in debito con tutti. | Eos Male Assoluto considera anche l'amore dei PG un debito da saldare, e questo rende più dura la confutazione. *(verso il Male)* |
+| Gli dicono che lo hanno scelto, e che resterebbero anche senza profezia | "Si può essere tenuti senza averlo meritato." | Si calma; torna a cercare gli altri bambini, anche se lo respingono. | È la "grazia immeritata" che confuta la Legge del Prezzo (DEC-0047): nel Capitolo 2 è un argomento pronto. *(equilibrio)* |
+| Gli rispondono con sincerità che non lo sanno ancora | "Anche loro non sono sicuri. Si può non essere sicuri." | Diventa più silenzioso e osserva i PG. | Eos impara che il dubbio è possibile: è il seme che il Capitolo 2 deve far germogliare (`il-limbo-di-eos.md` §2-3). *(equilibrio, con rischio)* |
+
+*Variante Nyx catturato.* Eos ha passato due anni a guardare un prigioniero. Chiede anche: "E lui? Lui lo tenete perché dovete?" Come i PG rispondono su Nyx pesa quanto la risposta su Eos stesso.
+
+---
+
+**Anno 3 — La porta chiusa** (Eos è adolescente; la crisi matura)
+
+*Situazione.* Da mesi Eos fa lo stesso sogno: una porta in fondo a un corridoio di radici, e dietro qualcuno che respira piano, che gli somiglia, che non ha mai visto. Non ha paura della persona. Ha paura di quello che potrebbe fare se uscisse. Lo racconta ai PG di notte, vicino alla sorgente.
+
+*La domanda di Eos.* "Devo aprirla, o devo murarla?"
+
+| Se i PG... | Cosa impara Eos | Cosa fa | Eredità per il Capitolo 2 |
+|---|---|---|---|
+| Gli dicono di murarla: ciò che può fare del male va rinchiuso prima che lo faccia | Applica il giudizio preventivo a sé stesso per primo. | Nel sogno mura la porta. Da quel momento è più sereno, più sicuro, più "pulito". | È la nascita del Limbo: la sua parte oscura è la prima prigioniera. *(verso il Bene)* |
+| Gli dicono di aprirla solo se chi c'è dietro "si guadagna" il posto, o se ne paga il prezzo | Applica la Legge del Prezzo a sé stesso: anche una parte di lui deve pagare per esistere. | Nel sogno chiude la porta con un registro appeso: chi è dietro uscirà quando avrà saldato il conto. | È la nascita della Cripta del Debito: la sua parte buona è la prima debitrice. *(verso il Male)* |
+| Gli dicono di non murarla e di non aprirla ora: chi c'è dietro è parte di lui, e verrà il tempo di conoscerlo | Ascolta, ma **non è convinto**: ha già paura. | Fa comunque la scelta della metà che ha pesato di più nei tre anni, ma ricorda le parole dei PG. | Nel Capitolo 2 Eos sa già, da qualche parte, che i PG gli avevano detto di non farlo: il dubbio ha un appiglio. *(equilibrio)* |
+
+*Raccordo.* Questo dilemma è l'anticamera dell'evento che chiude il downtime e innesca il Capitolo 2 (§5, terzo anno, DA DEFINIRE): la porta murata nel sogno diventa qualcosa di reale.
+
+---
+
+**Esito complessivo (IPOTESI)**
+
+| Bilancio dei tre anni (dilemmi + azioni) | Ramo del Capitolo 2 |
 |---|---|
-| Danno ragione a Eos sull'allontanamento | La colpa di uno diventa la colpa di tutti, e il pericolo futuro giustifica la condanna presente. È la soglia del Limbo. *(verso il Bene Assoluto)* |
-| Danno ragione a Eos sulla "vita per una vita" o chiedono al branco un prezzo pesante | Il prezzo diventa legge anche quando nessuno lo chiede più. È la soglia della Cripta del Debito. *(verso il Male Assoluto)* |
-| Lo contraddicono: chiedono a chi ha sbagliato di riparare, aiutano il branco a superare l'inverno e parlano ai druidi di Silvanus e di Eldath | Eos ascolta, ma per la prima volta **non è convinto**. La sua risposta resta un passo più estrema di quella dei PG: è il segnale che la deriva ha già preso una direzione (quella pesata nei tre anni). |
+| Prevale il giudizio preventivo | Crisi del Limbo (Bene Assoluto) |
+| Prevale la Legge del Prezzo | Crisi della Cripta del Debito (Male Assoluto) |
+| Parità | Decidono le azioni dei PG (Specchio, Nyx, trattamento del rifugio); se c'è ancora parità, decide l'anno 3 |
 
-*Raccordo.* Questo dilemma precede l'evento che chiude il downtime e innesca il Capitolo 2 (§5, terzo anno, DA DEFINIRE). Può esserne l'anticamera.
+Ogni risposta "di equilibrio" data nei tre anni diventa un **ricordo** che i PG possono richiamare nel Capitolo 2 per confutare l'Assoluto. Proposta meccanica: ogni ricordo dà **vantaggio a una prova** di confutazione (Persuasione o Intuizione) nel Capitolo 2, oppure permette di ripetere una prova fallita. Se i PG hanno solo risposte di equilibrio, Eos assolutizza comunque (DEC-0046), ma il Capitolo 2 parte con tre ricordi in mano.
 
 ## 7. Domande aperte per l'autore
 
-Le domande del 13/12/2026 sono risolte in DEC-0079 e DEC-0080 (§0, §2, §3.3). Restano aperte:
+Risolte: DEC-0079, DEC-0080, DEC-0081 (identità dello straniero mai chiarita). Restano aperte:
 
-1. **I tre dilemmi** (§6.1): approvarli, modificarli o sostituirli.
-2. **Lo straniero dell'anno 2**: innocente, spia dell'Alba o mai chiarito?
+1. **I tre dilemmi, bozza 2** (§6.1): approvarli, modificarli o sostituirli.
+2. **Esito complessivo** (§6.1): bilancio e "ricordi" come vantaggio nel Capitolo 2.
 3. **Terzo anno**: le mosse finali dei rivali e l'evento che chiude il downtime e innesca il Capitolo 2 (§5).
