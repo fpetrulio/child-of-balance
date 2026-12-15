@@ -22,7 +22,10 @@ In quell'assenza, la fazione opposta al ramo preso lo intercetta e lui le si uni
 |---|---|
 | -339 | Morte del primo Eos, caduta di Netheril (Follia di Karsus) — lo stesso istante in cui il culto di Amaunator comincia a spegnersi e Thultanthar si ritira nel Piano d'Ombra. Entrambi i culti futuri derivano da qui il proprio know-how ancestrale. |
 | 1372 | Thultanthar torna sul Piano Materiale come Città delle Ombre, sopra l'Anauroch. |
-| 1484-1489 | Secondo Rimescolamento. |
+| 1484-1487 | Secondo Rimescolamento (le preghiere tornano a essere ascoltate nel 1489). |
+| 1484-1485 | Guerra delle Marche d'Argento: cade Sundabar, Nesmé è distrutta; nel 1485 Silverymoon resiste e Hartusk è sconfitto. |
+| 1487 | Thultanthar precipita su Myth Drannor; fine del secondo impero di Netheril. |
+| 1488 | Si scioglie la Lega delle Marche d'Argento. |
 | **1492 (presente)** | **Capitolo 1**: nascita del nuovo Eos nella High Forest, assalto al santuario, fuga dei PG con il neonato. |
 | 1492-~1495 (Downtime I, ~3 anni) | Eos cresce da neonato ad adolescente; l'educazione dei PG lo orienta verso un Assoluto. |
 | ~1495 | **Capitolo 2**: crisi del Limbo o della Cripta del Debito; dubbio piantato; Eos si allontana. |

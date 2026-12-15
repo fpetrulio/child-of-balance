@@ -117,6 +117,7 @@ H) Un decision gate alla volta (vedi nota di processo in §1); fine sessione →
 - **2026-10-16 · Mito primordiale recuperato (DEC-0069), profezia per frammenti (DEC-0070), scena del rifugio con Ilyndra Farwatch (DEC-0071), assalto ristrutturato con Fendrel, Segno Gemello e battaglia a tre bilanciata (DEC-0072–0076).**
 - **2026-10-17 · Usabilità del Capitolo 1: box d'apertura, scaling per party, incontri casuali, roster PNG (DEC-0077).**
 - **2026-11-05 · Ripresa del progetto: changelog 13-17 ottobre ricostruiti retroattivamente (CL-79–CL-99), Project Index, Roadmap e Principi di Design riallineati.**
+- **2026-12-15 · Il canone dei Forgotten Realms prevale sempre (DEC-0084): corretti Thultanthar (caduta nel 1487), Sundabar (caduta nel 1484), Silverymoon e Loudwater; guida per i giocatori con contesto del 1492.**
 
 ## 9. Documenti in questo archivio locale
 

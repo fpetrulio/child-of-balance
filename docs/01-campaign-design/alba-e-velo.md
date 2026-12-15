@@ -69,9 +69,11 @@ Una rete clandestina di Shadovar rinnegati di Thultanthar — fedeli a Shar per 
 
 ### Storia
 
-Quando Thultanthar tornò sul Piano Materiale nel 1372 DR, fluttuando come Città delle Ombre sopra il deserto di Anauroch, la maggioranza dei suoi principi scelse una politica di apertura cauta verso la superficie — commercio, diplomazia selettiva, un'immagine più governabile di quella che Netheril aveva avuto in vita. Una minoranza di nobili, archimaghi e ufficiali non lo accettò mai. Fra questi, Caladrien Thaelmorn — un archimago di rango minore, mai asceso ai vertici formali della città, che durante i secoli di isolamento nel Piano d'Ombra aveva studiato ossessivamente i resoconti dell'ultima generazione di Netheril, convincendosi che il crollo dell'impero non fu un fallimento della sua ambizione, ma della sua onestà: Netheril prometteva potere senza prezzo, e ogni promessa non onesta, prima o poi, crolla.
+Quando Thultanthar tornò sul Piano Materiale nel 1372 DR, fluttuando come Città delle Ombre sopra il deserto di Anauroch, i suoi principi scelsero la via più diretta: ricostruire l'impero con la conquista. Uno solo, fra i minori, giudicò la scelta un errore già commesso. Caladrien Thaelmorn — un archimago di rango minore, mai asceso ai vertici formali della città — durante i secoli di isolamento nel Piano d'Ombra aveva studiato ossessivamente i resoconti dell'ultima generazione di Netheril, convincendosi che il crollo dell'impero non fu un fallimento della sua ambizione, ma della sua onestà: Netheril prometteva potere senza prezzo, e ogni promessa non onesta, prima o poi, crolla.
 
 Thaelmorn lasciò Thultanthar poco dopo il suo ritorno sul Piano Materiale, ufficialmente in missione di ricognizione sulla superficie, e non fece mai più rapporto. Nei decenni successivi ha costruito, lontano dagli occhi della propria città quanto da quelli del mondo di superficie, il Velo dell'Ultima Quiete: una rete che non cerca di restaurare Netheril con la forza bruta, ma di ricostruirne il dominio attraverso una verità che nessuno vuole sentire — che ogni dono ha un prezzo, sempre, e che la vera pace arriva solo quando quel prezzo è conosciuto e accettato da tutti, senza eccezioni e senza illusioni.
+
+Nel 1487 DR, sconfitto il suo Alto Principe da Elminster, Thultanthar precipitò su Myth Drannor: le due città si distrussero a vicenda e il secondo impero di Netheril finì con loro. Pochi Shadovar sopravvissero, dispersi e in guerra con i Bedine nell'Anauroch. Per Thaelmorn fu la prova definitiva della Legge del Prezzo, e la sua rete, fino ad allora un manipolo di disertori, divenne l'unico posto dove un superstite potesse ancora servire Netheril (IPOTESI sul movente e sul reclutamento; la caduta è canone, DEC-0084).
 
 ### Dogmi e credenze
 
@@ -99,8 +101,8 @@ Vedi `characters-and-factions.md` §5 (DEC-0041/0043) per il piano operativo com
 
 | DC | Informazione |
 |----|----|
-| 8 | Thultanthar, la Città delle Ombre, fluttua sopra l'Anauroch dal 1372 DR; non tutti i suoi nobili ne condividono la politica ufficiale. |
-| 15 | Una minoranza di Shadovar rifiuta l'apertura verso la superficie, sognando di restaurare il dominio imperiale di Netheril. |
+| 8 | Thultanthar, la Città delle Ombre, tornò nel 1372 DR e precipitò su Myth Drannor nel 1487 DR, trascinando con sé l'impero di Netheril. |
+| 15 | Pochi Shadovar sono sopravvissuti alla caduta; alcuni sognano ancora di restaurare il dominio imperiale di Netheril. |
 | 22* | Un archimago minore lasciò Thultanthar poco dopo il suo ritorno sul Piano Materiale, ufficialmente in missione, senza mai fare rapporto. |
 | 28* | Quell'archimago è il vero fondatore del Velo dell'Ultima Quiete, oggi conosciuto solo come "il Custode del Silenzio". |
 
