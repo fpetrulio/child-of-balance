@@ -10,4 +10,8 @@ CL-101 | IPOTESI | Raccordi scritti per far quadrare il canone, da approvare: os
 
 CL-102 | MATERIALE PER I GIOCATORI | Preparata la guida alla creazione del personaggio (incipit, sei ordini, razze suggerite, contesto storico del 1492, elenco dei dettagli da scrivere; scheda a domande SCARTATA dall'autore). Esclusi di proposito: il viandante ricorrente, i presagi sugli oggetti, la nascita, i culti, le illustrazioni delle reliquie.
 
-CL-103 | APERTO | Perrin Oakhollow: la lastra gli sarebbe stata donata da ragazzo dal Vetraio Grigio, ma il primo Eos muore nel -339 DR; inoltre risulta «quinto Maestro» dal -50 DR. Incoerenza interna, non di canone: da decidere.
+CL-103 | RISOLTO (vedi CL-105) | Incoerenza su Perrin Oakhollow: la lastra gli sarebbe stata donata da ragazzo dal Vetraio Grigio, ma il primo Eos muore nel -339 DR; inoltre risultava «quinto Maestro» dal -50 DR.
+
+CL-104 | CONFERMATO (DEC-0085) | Nomi propri dei Forgotten Realms in inglese in tutti i documenti di design e nel manuale. Corretto anche il nome dell'anno 1358 DR (Year of Shadows, non "Anno dello Scudo"). Restano da verificare in fonte, e quindi ancora in italiano: "Marea Cedevole", "Pugni Millenari", "Sventra-Budella", "Sale della Giustizia Perenne".
+
+CL-105 | IPOTESI applicata su richiesta dell'autore | Il Vetraio Grigio lasciò la lastra ai primi soffiatori (ca. -430 DR). Dimenticata in magazzino come difettosa, Perrin la trovò da apprendista. L'indizio «verso la High Forest» è tramandato da Maestro a Maestro. Perrin è l'ultimo di una lunga linea, non il quinto. Soluzione da approvare.

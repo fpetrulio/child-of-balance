@@ -96,7 +96,7 @@ Per ogni filone: cosa sanno i PG alla fine del Capitolo 1, cosa vorranno ragione
 
 ### 3.4 I due culti
 - **Cosa sanno**:
-  - i "Mantelli Dorati" (l'Alba travestita da pellegrini della Fratellanza del Sole Glorioso), Thessaly Dawnbreaker e il deva vincolato;
+  - i "Mantelli Dorati" (l'Alba travestita da pellegrini della Brotherhood of the Glorious Sun), Thessaly Dawnbreaker e il deva vincolato;
   - gli Agenti Ombra del Velo, Nyx Kelvorn e il bodak;
   - quello che hanno ricavato dalle tabelle di conoscenza del Capitolo 1 (Sunmaster e Amaunator, il rito di Orcus).
 - **Cosa faranno**: capire chi sono, perché li vogliono, se torneranno.

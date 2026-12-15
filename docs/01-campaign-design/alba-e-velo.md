@@ -6,11 +6,11 @@ Stato: IPOTESI IN SVILUPPO — espande in prosa discorsiva e stile wiki (richies
 
 ## 1. Ordine dell'Alba Incorrotta
 
-Uno scisma dall'interno della stessa chiesa di Lathander, non un culto di estranei: un pugno di Sunmaster — il ramo un tempo indipendente del clero di Amaunator, ufficialmente riconciliato con la fede di Lathander come "Fratellanza del Sole Glorioso" — che ha rigettato quella riconciliazione e si è ritirato nella clandestinità, convinto che la luce vera non debba mai scendere a patti con l'ombra.
+Uno scisma dall'interno della stessa chiesa di Lathander, non un culto di estranei: un pugno di Sunmaster — il ramo un tempo indipendente del clero di Amaunator, ufficialmente riconciliato con la fede di Lathander come "Brotherhood of the Glorious Sun" — che ha rigettato quella riconciliazione e si è ritirato nella clandestinità, convinto che la luce vera non debba mai scendere a patti con l'ombra.
 
 ### Storia
 
-Lo scisma affonda le radici nel Secondo Rimescolamento, quando la riconciliazione fra la Fratellanza del Sole Glorioso e la chiesa madre di Lathander fu celebrata in tutto il Dragon Coast come la fine di un'antica frattura religiosa. Non tutti i Sunmaster la vissero come una guarigione. Per una minoranza irriducibile, concentrata attorno a Elversult — storico centro spirituale del culto di Amaunator, e ancora oggi terreno fertile per chi rimpiange il rigore dell'antico dio-sole — la riconciliazione fu un tradimento: Amaunator giudicava, ordinava, non perdonava per principio; Lathander perdona, rinnova, lascia spazio all'errore. Agli occhi di questi dissidenti, fondere le due teologie non produsse una sintesi migliore, produsse una luce annacquata, incapace di tagliare nettamente fra ciò che merita di rinascere e ciò che merita solo di essere bruciato via.
+Lo scisma affonda le radici nel Second Sundering, quando la riconciliazione fra la Brotherhood of the Glorious Sun e la chiesa madre di Lathander fu celebrata in tutto il Dragon Coast come la fine di un'antica frattura religiosa. Non tutti i Sunmaster la vissero come una guarigione. Per una minoranza irriducibile, concentrata attorno a Elversult — storico centro spirituale del culto di Amaunator, e ancora oggi terreno fertile per chi rimpiange il rigore dell'antico dio-sole — la riconciliazione fu un tradimento: Amaunator giudicava, ordinava, non perdonava per principio; Lathander perdona, rinnova, lascia spazio all'errore. Agli occhi di questi dissidenti, fondere le due teologie non produsse una sintesi migliore, produsse una luce annacquata, incapace di tagliare nettamente fra ciò che merita di rinascere e ciò che merita solo di essere bruciato via.
 
 Per quasi vent'anni questi dissidenti rimasero una corrente interna scontenta, mai del tutto sommersa, mai abbastanza organizzata da rompere apertamente. Il cambiamento arrivò con Alderic Sunmane — allora un rispettato arcidiacono della Fratellanza, abbastanza anziano da ricordare personalmente l'ultima generazione di Sunmaster pre-riconciliazione — che lasciò pubblicamente il proprio incarico per "ritirarsi in contemplazione" e invece fondò, nell'ombra, l'Ordine dell'Alba Incorrotta: non un nuovo culto, insisteva, ma il vero culto di Amaunator, l'unico rimasto fedele a ciò che la luce era sempre stata prima che la si addolcisse per compiacere i deboli.
 
@@ -18,7 +18,7 @@ L'Ordine resta oggi una rete clandestina, mai più grande di poche decine di mem
 
 ### Dogmi e credenze
 
-Il nucleo teologico dell'Alba non è "il bene deve vincere" — è che il bene, per essere reale, non può coesistere con ciò che corrompe: deve giudicarlo e rimuoverlo prima che faccia danno, non limitarsi a curarne le conseguenze dopo. Dove la Fratellanza del Sole Glorioso insegna che l'alba è una seconda possibilità concessa ogni giorno, l'Alba Incorrotta insegna che l'alba vera non tramonta mai più una volta sorta — una luce che smette di giudicare, nella loro dottrina, ha già cominciato a corrompersi.
+Il nucleo teologico dell'Alba non è "il bene deve vincere" — è che il bene, per essere reale, non può coesistere con ciò che corrompe: deve giudicarlo e rimuoverlo prima che faccia danno, non limitarsi a curarne le conseguenze dopo. Dove la Brotherhood of the Glorious Sun insegna che l'alba è una seconda possibilità concessa ogni giorno, l'Alba Incorrotta insegna che l'alba vera non tramonta mai più una volta sorta — una luce che smette di giudicare, nella loro dottrina, ha già cominciato a corrompersi.
 
 Massima dell'Ordine: *"La luce non può essere condivisa. Deve guidare."* — non un invito alla tolleranza di più fedi sotto lo stesso cielo, ma una rivendicazione: esiste una sola luce legittima, e il compito dei devoti è farla riconoscere come tale, non negoziarne la posizione.
 
@@ -69,7 +69,7 @@ Una rete clandestina di Shadovar rinnegati di Thultanthar — fedeli a Shar per 
 
 ### Storia
 
-Quando Thultanthar tornò sul Piano Materiale nel 1372 DR, fluttuando come Città delle Ombre sopra il deserto di Anauroch, i suoi principi scelsero la via più diretta: ricostruire l'impero con la conquista. Uno solo, fra i minori, giudicò la scelta un errore già commesso. Caladrien Thaelmorn — un archimago di rango minore, mai asceso ai vertici formali della città — durante i secoli di isolamento nel Piano d'Ombra aveva studiato ossessivamente i resoconti dell'ultima generazione di Netheril, convincendosi che il crollo dell'impero non fu un fallimento della sua ambizione, ma della sua onestà: Netheril prometteva potere senza prezzo, e ogni promessa non onesta, prima o poi, crolla.
+Quando Thultanthar tornò sul Piano Materiale nel 1372 DR, fluttuando come City of Shade sopra il deserto di Anauroch, i suoi principi scelsero la via più diretta: ricostruire l'impero con la conquista. Uno solo, fra i minori, giudicò la scelta un errore già commesso. Caladrien Thaelmorn — un archimago di rango minore, mai asceso ai vertici formali della città — durante i secoli di isolamento nel Plane of Shadow aveva studiato ossessivamente i resoconti dell'ultima generazione di Netheril, convincendosi che il crollo dell'impero non fu un fallimento della sua ambizione, ma della sua onestà: Netheril prometteva potere senza prezzo, e ogni promessa non onesta, prima o poi, crolla.
 
 Thaelmorn lasciò Thultanthar poco dopo il suo ritorno sul Piano Materiale, ufficialmente in missione di ricognizione sulla superficie, e non fece mai più rapporto. Nei decenni successivi ha costruito, lontano dagli occhi della propria città quanto da quelli del mondo di superficie, il Velo dell'Ultima Quiete: una rete che non cerca di restaurare Netheril con la forza bruta, ma di ricostruirne il dominio attraverso una verità che nessuno vuole sentire — che ogni dono ha un prezzo, sempre, e che la vera pace arriva solo quando quel prezzo è conosciuto e accettato da tutti, senza eccezioni e senza illusioni.
 
@@ -101,7 +101,7 @@ Vedi `characters-and-factions.md` §5 (DEC-0041/0043) per il piano operativo com
 
 | DC | Informazione |
 |----|----|
-| 8 | Thultanthar, la Città delle Ombre, tornò nel 1372 DR e precipitò su Myth Drannor nel 1487 DR, trascinando con sé l'impero di Netheril. |
+| 8 | Thultanthar, la City of Shade, tornò nel 1372 DR e precipitò su Myth Drannor nel 1487 DR, trascinando con sé l'impero di Netheril. |
 | 15 | Pochi Shadovar sono sopravvissuti alla caduta; alcuni sognano ancora di restaurare il dominio imperiale di Netheril. |
 | 22* | Un archimago minore lasciò Thultanthar poco dopo il suo ritorno sul Piano Materiale, ufficialmente in missione, senza mai fare rapporto. |
 | 28* | Quell'archimago è il vero fondatore del Velo dell'Ultima Quiete, oggi conosciuto solo come "il Custode del Silenzio". |

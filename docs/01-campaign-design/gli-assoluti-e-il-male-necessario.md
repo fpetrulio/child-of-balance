@@ -62,7 +62,7 @@ NON TRATTARE COME CANONICO — Eos che cancella i sofferenti perché soffrono; E
 ## 5. Seconda direzione: mini-storie del Bene senza dolore (non approvate)
 
 - IPOTESI — "Il Villaggio Senza Delitti", localizzazione proposta Triboar Trail: Eos altera le intenzioni e le emozioni degli abitanti. Un contadino investe mortalmente il figlio ma non prova dolore; la madre chiede «Potete farmi tornare il dolore? Anche solo per un giorno?» Problema: resta fondato sulla premessa contestata della cancellazione del dolore.
-- IPOTESI — "Il Processo che Non Avviene", città dell'Alleanza dei Lord: un uomo accusato di tradimento viene eliminato prima del verdetto perché destinato alla corruzione; il giudizio diventa inutile.
+- IPOTESI — "Il Processo che Non Avviene", città della Lords' Alliance: un uomo accusato di tradimento viene eliminato prima del verdetto perché destinato alla corruzione; il giudizio diventa inutile.
 - IPOTESI — "La Bambina che Non Può Scegliere", monastero benedetto: una bambina incapace di emozioni intense vede una tortura senza reagire e chiede «Cos'è il coraggio?»
 
 Nessun luogo o PNG ha ricevuto approvazione.
@@ -125,7 +125,7 @@ DA DEFINIRE — Quale morale o anti-morale persegue Eos, come genera conseguenze
 
 ## 10. Elenco di luoghi e PNG proposti (nessuno approvato)
 
-Villaggio lungo Triboar Trail; città dell'Alleanza dei Lord; monastero benedetto; città-stato sotto avatar oscuro; tempio distrutto; zona di carestia; città di frontiera; ospedale-templio; villaggio del bambino e frammento extraplanare.
+Villaggio lungo Triboar Trail; città della Lords' Alliance; monastero benedetto; città-stato sotto avatar oscuro; tempio distrutto; zona di carestia; città di frontiera; ospedale-templio; villaggio del bambino e frammento extraplanare.
 
 PNG proposti: bambino sigillato, capo del culto infiltrato, tiranno misericordioso, sacerdote martire, prigioniero del rituale; nessuna scheda nominativa/stats approvata.
 
