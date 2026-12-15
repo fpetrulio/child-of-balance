@@ -32,7 +32,7 @@ Le fasi della progressione di livelli sono SOLO ipotesi.
 
 **AGGIORNAMENTO 12 OTTOBRE 2026 (sessione Gate A) — Gate A RISOLTO IN GRAN PARTE. Il vero destino di Eos è la Neutralità druidica (DEC-0027), non il Bene o il Male Assoluto — spiega perché il primo Eos era druido e la profezia affidata ai druidi, e identifica l'errore filosofico comune ai due Assoluti (DEC-0028). Censite 6 reliquie-Impronte (una per coppia di domini da Chierico canonici: Vita/Morte, Luce/Ombra, Conoscenza/Inganno, Creazione/Distruzione, Guerra/Pace, Natura/Arcano), ciascuna con due poteri assoluti contrapposti pensati per generare avventure di recupero (DEC-0029/0030). Costo del potere: Registro dell'Equilibrio (DEC-0031) — ogni squilibrio creato con le reliquie si inverte se Eos trova la Neutralità; dettaglio se diventerà un oggetto concreto ("La Bilancia di Eos") rimandato al Gate D/finale. Tema per i giocatori: accettare la mortalità come capacità, non solo limite (DEC-0032). Livello iniziale confermato a 1, range ampio (vicino a 1–20) proposto come nota di lavoro per il Gate E (DEC-0033). Dettagli completi in [Potere di Eos §16](../01-campaign-design/potere-di-eos-workshop.md#16-risoluzione-del-gate-a--12-ottobre-2026). Prossimo passo: Gate B, in una sessione separata.**
 
-**AGGIORNAMENTO 5 NOVEMBRE 2026 — Ripresa del progetto. Fra il 13 e il 17 ottobre il Gate F (primo vertical slice) è avanzato molto: Capitolo 1 completo e usabile a tavolo, dal Prologo al checkpoint di Livello 3 (DEC-0058–0077; changelog ricostruiti retroattivamente in `session-archive/`, CL-79–CL-98). Restano aperti per chiudere il Gate F: mappa del Santuario, conversione Foundry e test su The Forge. Il Session Log non registra ancora sessioni giocate.**
+**AGGIORNAMENTO 5 NOVEMBRE 2026 — Ripresa del progetto. Fra il 13 e il 17 ottobre il Gate F (primo vertical slice) è avanzato molto: Capitolo 1 completo e usabile a tavolo, dal Prologo al checkpoint di Livello 3 (DEC-0058–0077; changelog ricostruiti retroattivamente in `session-archive/`, CL-79–CL-98). Restano aperti per chiudere il Gate F: mappa del Santuario, conversione Foundry e test su The Forge. Il Session Log non registra ancora sessioni giocate.** **Aggiornamento 13/12/2026: Downtime I completo e promosso nel manuale (`Interludio1.tex`, DEC-0078–0083).**
 
 ## 3. Documenti e link (Drive, sorgenti)
 
@@ -117,6 +117,7 @@ H) Un decision gate alla volta (vedi nota di processo in §1); fine sessione →
 - **2026-10-16 · Mito primordiale recuperato (DEC-0069), profezia per frammenti (DEC-0070), scena del rifugio con Ilyndra Farwatch (DEC-0071), assalto ristrutturato con Fendrel, Segno Gemello e battaglia a tre bilanciata (DEC-0072–0076).**
 - **2026-10-17 · Usabilità del Capitolo 1: box d'apertura, scaling per party, incontri casuali, roster PNG (DEC-0077).**
 - **2026-11-05 · Ripresa del progetto: changelog 13-17 ottobre ricostruiti retroattivamente (CL-79–CL-99), Project Index, Roadmap e Principi di Design riallineati.**
+- **2026-12-13 · Downtime I progettato e promosso nel manuale (`Interludio1.tex`): regole di downtime di Xanathar, PG nel rifugio di Silvanus con la sorgente di Eldath (DEC-0078/0079), costo di attivazione delle Impronte in Dadi Vita e sfinimento (DEC-0080), straniero mai chiarito (DEC-0081), tre dilemmi introspettivi, notizie lontane dei culti e primo atto assoluto di Eos (DEC-0082/0083).**
 - **2026-12-15 · Il canone dei Forgotten Realms prevale sempre (DEC-0084): corretti Thultanthar (caduta nel 1487), Sundabar (caduta nel 1484), Silverymoon e Loudwater; guida per i giocatori con contesto del 1492. Nomi propri in inglese (DEC-0085); raccordi e storia di Perrin approvati (DEC-0086).**
 
 ## 9. Documenti in questo archivio locale
@@ -141,5 +142,6 @@ H) Un decision gate alla volta (vedi nota di processo in §1); fine sessione →
 | Changelog + Handoff 2026-10-16 | `docs/00-project-management/session-archive/2026-10-16-changelog-handoff.md` |
 | Changelog + Handoff 2026-10-17 | `docs/00-project-management/session-archive/2026-10-17-changelog-handoff.md` |
 | Changelog + Handoff 2026-11-05 | `docs/00-project-management/session-archive/2026-11-05-changelog-handoff.md` |
+| Changelog + Handoff 2026-12-13 | `docs/00-project-management/session-archive/2026-12-13-changelog-handoff.md` |
 
 Le cartelle `assets/`, `archive/` e `foundry/` sono pronte ma vuote lato contenuto (coerente con lo stato su Drive al 12 ottobre 2026): nessun asset, bozza superata o materiale di riferimento era ancora stato caricato.
