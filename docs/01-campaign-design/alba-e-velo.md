@@ -73,7 +73,7 @@ Quando Thultanthar tornò sul Piano Materiale nel 1372 DR, fluttuando come City 
 
 Thaelmorn lasciò Thultanthar poco dopo il suo ritorno sul Piano Materiale, ufficialmente in missione di ricognizione sulla superficie, e non fece mai più rapporto. Nei decenni successivi ha costruito, lontano dagli occhi della propria città quanto da quelli del mondo di superficie, il Velo dell'Ultima Quiete: una rete che non cerca di restaurare Netheril con la forza bruta, ma di ricostruirne il dominio attraverso una verità che nessuno vuole sentire — che ogni dono ha un prezzo, sempre, e che la vera pace arriva solo quando quel prezzo è conosciuto e accettato da tutti, senza eccezioni e senza illusioni.
 
-Nel 1487 DR, sconfitto il suo Alto Principe da Elminster, Thultanthar precipitò su Myth Drannor: le due città si distrussero a vicenda e il secondo impero di Netheril finì con loro. Pochi Shadovar sopravvissero, dispersi e in guerra con i Bedine nell'Anauroch. Per Thaelmorn fu la prova definitiva della Legge del Prezzo, e la sua rete, fino ad allora un manipolo di disertori, divenne l'unico posto dove un superstite potesse ancora servire Netheril (IPOTESI sul movente e sul reclutamento; la caduta è canone, DEC-0084).
+Nel 1487 DR, sconfitto il suo Alto Principe da Elminster, Thultanthar precipitò su Myth Drannor: le due città si distrussero a vicenda e il secondo impero di Netheril finì con loro. Pochi Shadovar sopravvissero, dispersi e in guerra con i Bedine nell'Anauroch. Per Thaelmorn fu la prova definitiva della Legge del Prezzo, e la sua rete, fino ad allora un manipolo di disertori, divenne l'unico posto dove un superstite potesse ancora servire Netheril (movente e reclutamento CONFERMATI, DEC-0086; la caduta è canone, DEC-0084).
 
 ### Dogmi e credenze
 
