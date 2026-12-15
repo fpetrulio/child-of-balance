@@ -4,3 +4,9 @@ latex/manual/img/*.jpg filter=lfs diff=lfs merge=lfs -text
 assets/concept-art/**/*.png filter=lfs diff=lfs merge=lfs -text
 assets/concept-art/*.png filter=lfs diff=lfs merge=lfs -text
 assets/concept-art/*.jpg filter=lfs diff=lfs merge=lfs -text
+assets/maps/*.jpg filter=lfs diff=lfs merge=lfs -text
+assets/maps/*.png filter=lfs diff=lfs merge=lfs -text
+assets/maps/*.webp filter=lfs diff=lfs merge=lfs -text
+foundry/child-of-balance/**/*.webp filter=lfs diff=lfs merge=lfs -text
+foundry/child-of-balance/**/*.png filter=lfs diff=lfs merge=lfs -text
+foundry/child-of-balance/**/*.jpg filter=lfs diff=lfs merge=lfs -text

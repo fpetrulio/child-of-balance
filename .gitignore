@@ -16,3 +16,9 @@ node_modules/
 .env
 .env.*
 !.env.example
+
+# build del modulo Foundry (foundry/scripts/deploy-forge.mjs)
+foundry/node_modules/
+foundry/dist/
+foundry/child-of-balance/packs/*/
+!foundry/child-of-balance/packs/_source/

@@ -43,6 +43,7 @@ Qualsiasi upgrade deve essere verificato rispetto alle versioni di Foundry, del 
 - Obiettivo build: PDF dal template LaTeX; ZIP installabile Foundry; module.json con versioni minime e URL validi; GitHub Releases.
 - Per repository privati, gli URL di installazione non sono automaticamente accessibili. Con repository pubblico, i release artifact possono essere esposti tramite URL stabili.
 - Test minimi: manifest valido, attivazione, macro/prototipo, creazione journal e scena, accesso ai media, import Adventure Compendium, isolamento spoiler.
+- **Aggiornamento 15/12/2026 (DEC-0087)**: superati i due punti sul repository pubblico e sulle GitHub Releases. Il repository è privato; il modulo si costruisce e si carica nella Assets Library di The Forge con la GitHub Action "Deploy su The Forge", che parte **solo a comando** (Actions → Run workflow, oppure `gh workflow run deploy-forge.yml -f version=X.Y.Z`), mai su push o pull request. L'URL del `module.json` caricato resta stabile fra le versioni: su The Forge si installa una volta da Bazaar → Install From Manifest e poi si aggiorna. Serve il secret `FORGE_API_KEY` (chiave API di The Forge con permesso di scrittura sugli asset). Le mappe si generano con il tool `vvt-map-builder` (repo privato), dove stanno i pack di asset: la Action non li scarica (6 GB e banda Git LFS).
 
 ## 6. Sicurezza editoriale e licenze
 

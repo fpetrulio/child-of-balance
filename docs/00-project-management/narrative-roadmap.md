@@ -109,6 +109,8 @@ Repository autonomo GitHub Child of Balance (pubblico in linea di principio); re
 
 **GATE DI USCITA:** installazione verificata e licenze controllate.
 
+**Aggiornamento 15/12/2026 (DEC-0087, decisione dell'autore)**: il repository diventa **privato** e il deploy avviene dalla repo verso The Forge, **solo a comando**. Il manifest e lo zip non stanno più su GitHub Releases ma nella Assets Library di The Forge, quindi non serve un repository pubblico. Motivi: togliere lavoro manuale, non esporre gli spoiler del GM e poter includere mappe fatte con asset a licenza personale (Forgotten Adventures). Pipeline: GitHub Action `.github/workflows/deploy-forge.yml` (solo `workflow_dispatch`) e script `foundry/scripts/deploy-forge.mjs`. Il resto del Gate G (licenze, versioni marcate, installazione verificata) resta valido.
+
 ## 8. Rischi e incoerenze da non nascondere
 
 - **R1** — Il primo Eos è druido elfo millenario; nuovo Eos neonato; l'Eos del Limbo deve essere cresciuto e avere potere sufficiente. Collocazione temporale aperta.

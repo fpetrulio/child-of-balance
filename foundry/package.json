@@ -1,0 +1,14 @@
+{
+  "name": "child-of-balance-foundry",
+  "private": true,
+  "type": "module",
+  "description": "Costruisce il modulo Foundry di Child of Balance e lo carica su The Forge (solo a comando, vedi .github/workflows/deploy-forge.yml).",
+  "scripts": {
+    "deploy": "node scripts/deploy-forge.mjs",
+    "build": "node scripts/deploy-forge.mjs --dry-run"
+  },
+  "dependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.5"
+  },
+  "engines": { "node": ">=22" }
+}
